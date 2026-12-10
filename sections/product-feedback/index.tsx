@@ -10,7 +10,7 @@ export default function ProductFeedback({ settings, model, preview }: Props) {
   if (!reviews && !asked) return preview && <Hint>Esta peça ainda não tem avaliações nem dúvidas. A seção aparece quando tiver.</Hint>
 
   return (
-    <section className="block feedback" data-scheme={settings.scheme || 'bg'} data-pad="m">
+    <section className="block feedback" data-scheme={settings.scheme || 'bg'} data-pad={settings.padding || 'm'}>
       <div className="wrap">
         {settings.title && (
           <header className="intro" data-align="center">

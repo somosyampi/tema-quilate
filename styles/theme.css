@@ -3307,8 +3307,30 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='overlay'][data-w
 }
 
 @media (min-width: 900px) {
-  .sizes-grid {
+  .sizes-grid[data-layout='side'] {
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .sizes-grid[data-layout='stacked'] .sizes-guide {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 48px;
+  }
+
+  .sizes-grid[data-layout='stacked'] .sizes-guide .intro {
+    grid-column: 1 / -1;
+    align-items: center;
+    text-align: center;
+  }
+
+  .sizes-grid[data-layout='stacked'] .sizes-guide .intro-text {
+    justify-items: center;
+    margin-inline: auto;
+  }
+
+  .sizes-grid[data-layout='stacked'] .sizes-table {
+    width: min(100%, 760px);
+    margin-inline: auto;
   }
 }
 
