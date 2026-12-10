@@ -1,0 +1,195 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home",
+    "listing",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagens",
+      "group": "Conteúdo",
+      "help": "Sem imagem, o banner mostra a arte do tema. Com mais de uma, elas passam de lado.",
+      "max": 4
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Nova coleção"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "O brilho que acompanha você"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Semijoias com acabamento de joia, feitas para o dia a dia e para as datas que pedem mais."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Ver a coleção",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Vazio, leva à primeira categoria da loja."
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "group": "Botões",
+      "default": "Presentes"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "points",
+      "type": "textarea",
+      "label": "Garantias abaixo dos botões",
+      "group": "Botões",
+      "default": "Garantia de 1 ano\nAntialérgicas\nEmbalagem para presente",
+      "help": "Uma por linha, até três. Vazio, não aparecem."
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "theme",
+          "label": "O do tema"
+        },
+        {
+          "value": "arch",
+          "label": "Moldura em arco"
+        },
+        {
+          "value": "overlay",
+          "label": "Foto inteira"
+        },
+        {
+          "value": "split",
+          "label": "Dividido"
+        }
+      ],
+      "default": "theme",
+      "help": "O do tema segue as configurações do tema, que os estilos prontos trocam."
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Imagem à esquerda",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "s",
+          "label": "Baixa"
+        },
+        {
+          "value": "m",
+          "label": "Média"
+        },
+        {
+          "value": "l",
+          "label": "Alta"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "overlay",
+      "type": "number",
+      "label": "Sombra sobre a foto (%)",
+      "group": "Layout",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "default": 30,
+      "help": "Na foto inteira: escurece a foto para o texto aparecer."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do texto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Ao centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "full_width",
+      "type": "boolean",
+      "label": "De ponta a ponta",
+      "group": "Layout",
+      "default": false,
+      "help": "Na foto inteira e no dividido."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    }
+  ]
+}

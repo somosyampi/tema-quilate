@@ -1,0 +1,53 @@
+{
+  "name": "Barra de compra fixa",
+  "icon": "shirt",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "label",
+      "type": "text",
+      "label": "Texto do botão",
+      "default": "Comprar agora"
+    },
+    {
+      "id": "installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "default": true
+    },
+    {
+      "id": "pix",
+      "type": "boolean",
+      "label": "Preço no Pix",
+      "default": true
+    },
+    {
+      "id": "rating",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "default": true
+    },
+    {
+      "id": "position",
+      "type": "select",
+      "label": "Posição",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Embaixo"
+        },
+        {
+          "value": "top",
+          "label": "Em cima"
+        }
+      ],
+      "default": "bottom",
+      "display": "buttons",
+      "help": "No computador, a barra aparece depois que o bloco de compra sai da tela. No celular, o botão de compra já fica fixo embaixo."
+    }
+  ]
+}

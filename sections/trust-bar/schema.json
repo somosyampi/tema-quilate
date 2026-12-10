@@ -1,0 +1,221 @@
+{
+  "name": "Vantagens",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "groups": [
+    "header",
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Itens",
+      "max": 5,
+      "help": "{parcelas} e {pix} vêm das formas de pagamento da loja; sem o dado, o item não aparece.",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "seal",
+              "label": "Selo de garantia",
+              "image": "/icons/seal.svg"
+            },
+            {
+              "value": "hypo",
+              "label": "Antialérgico",
+              "image": "/icons/hypo.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "gold",
+              "label": "Banho de ouro",
+              "image": "/icons/gold.svg"
+            },
+            {
+              "value": "box",
+              "label": "Estojo",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "gem",
+              "label": "Pedra / brilho",
+              "image": "/icons/gem.svg"
+            },
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca e devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade / brilho",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Proteção",
+              "image": "/icons/shield.svg"
+            }
+          ],
+          "default": "check",
+          "display": "images"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "card",
+          "text": "Até {parcelas}x sem juros"
+        },
+        {
+          "icon": "pix",
+          "text": "{pix}% off no Pix"
+        },
+        {
+          "icon": "seal",
+          "text": "Garantia de 1 ano"
+        },
+        {
+          "icon": "gift",
+          "text": "Embalagem para presente"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "line",
+          "label": "Faixa com diamantes"
+        },
+        {
+          "value": "boxed",
+          "label": "Molduras"
+        }
+      ],
+      "default": "line",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo própria",
+      "group": "Estilo",
+      "help": "Vazia, vale o esquema de cores da seção."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto própria",
+      "group": "Estilo"
+    }
+  ]
+}

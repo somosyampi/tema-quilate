@@ -1,0 +1,231 @@
+{
+  "name": "Cuidados com a peça",
+  "icon": "text-box",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Para durar mais"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Cuidados com sua semijoia"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Quatro hábitos simples mantêm o brilho por muito mais tempo."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Cuidados",
+      "group": "Conteúdo",
+      "max": 6,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "drop",
+              "label": "Água",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "perfume",
+              "label": "Perfume",
+              "image": "/icons/perfume.svg"
+            },
+            {
+              "value": "box",
+              "label": "Estojo",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "cloth",
+              "label": "Flanela",
+              "image": "/icons/cloth.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade / brilho",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "gem",
+              "label": "Pedra / brilho",
+              "image": "/icons/gem.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "hypo",
+              "label": "Antialérgico",
+              "image": "/icons/hypo.svg"
+            },
+            {
+              "value": "seal",
+              "label": "Selo de garantia",
+              "image": "/icons/seal.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medida",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            }
+          ],
+          "default": "sparkle",
+          "display": "images"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "drop",
+          "title": "Longe da água",
+          "text": "Tire a peça para tomar banho, nadar e treinar: água, suor e cloro desgastam o banho."
+        },
+        {
+          "icon": "perfume",
+          "title": "Perfume primeiro",
+          "text": "Passe perfume, creme e protetor solar antes e espere secar para colocar a peça."
+        },
+        {
+          "icon": "box",
+          "title": "Guarde separada",
+          "text": "Cada peça no seu saquinho ou estojo, longe da umidade e sem atrito com as outras."
+        },
+        {
+          "icon": "cloth",
+          "title": "Limpe com flanela",
+          "text": "Uma flanela macia e seca devolve o brilho. Nada de produtos abrasivos."
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Ícones em linha"
+        },
+        {
+          "value": "list",
+          "label": "Lista numerada"
+        }
+      ],
+      "default": "row",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Ao centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

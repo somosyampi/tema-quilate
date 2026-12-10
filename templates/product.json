@@ -1,0 +1,36 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    },
+    {
+      "id": "conjunto",
+      "type": "product-combos"
+    },
+    {
+      "id": "tamanhos",
+      "type": "ring-size"
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    },
+    {
+      "id": "cuidados",
+      "type": "care",
+      "settings": {
+        "layout": "list",
+        "scheme": "surface"
+      }
+    }
+  ]
+}

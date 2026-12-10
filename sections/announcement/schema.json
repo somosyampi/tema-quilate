@@ -1,0 +1,52 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Primeiro aviso",
+      "help": "Vazio, mostra as condições de pagamento da loja.",
+      "placeholder": "Frete grátis acima de R$ 299"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link do primeiro aviso"
+    },
+    {
+      "id": "text_2",
+      "type": "text",
+      "label": "Segundo aviso",
+      "help": "Aparece ao lado do primeiro no computador e se alterna com ele no celular.",
+      "placeholder": "Embalagem para presente em todos os pedidos"
+    },
+    {
+      "id": "link_2",
+      "type": "url",
+      "label": "Link do segundo aviso"
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "help": "Vazia, vale a cor da barra de aviso do tema."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto"
+    }
+  ]
+}

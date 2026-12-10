@@ -1,0 +1,181 @@
+{
+  "name": "Comparativo",
+  "icon": "document-lines",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Por que escolher"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Semijoia premium x bijuteria comum"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Por fora, parecem iguais. Por dentro, a diferença dura anos."
+    },
+    {
+      "id": "ours",
+      "type": "text",
+      "label": "Título da coluna da loja",
+      "group": "Colunas",
+      "default": "Nossas semijoias"
+    },
+    {
+      "id": "theirs",
+      "type": "text",
+      "label": "Título da outra coluna",
+      "group": "Colunas",
+      "default": "Bijuteria comum"
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "group": "Colunas",
+      "max": 10,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Critério"
+        },
+        {
+          "id": "ours",
+          "type": "text",
+          "label": "Na loja"
+        },
+        {
+          "id": "theirs",
+          "type": "text",
+          "label": "Na outra"
+        }
+      ],
+      "default": [
+        {
+          "label": "Banho",
+          "ours": "Ouro 18k em camadas",
+          "theirs": "Verniz ou banho fino"
+        },
+        {
+          "label": "Durabilidade",
+          "ours": "Anos, com os cuidados certos",
+          "theirs": "Semanas ou poucos meses"
+        },
+        {
+          "label": "Pele sensível",
+          "ours": "Antialérgica, sem níquel",
+          "theirs": "Pode conter níquel"
+        },
+        {
+          "label": "Garantia",
+          "ours": "1 ano contra defeitos",
+          "theirs": "Sem garantia"
+        },
+        {
+          "label": "Acabamento",
+          "ours": "Polimento e cravação cuidadosos",
+          "theirs": "Acabamento simples"
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "help": "Na página de produto e na landing page, sem link, leva à compra."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Ao centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

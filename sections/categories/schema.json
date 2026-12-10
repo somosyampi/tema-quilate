@@ -1,0 +1,248 @@
+{
+  "name": "Compre por peça",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Compre por peça"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Peças",
+      "group": "Conteúdo",
+      "max": 8,
+      "help": "Sem categoria nem link, a peça leva à busca pelo nome dela.",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "earring",
+              "label": "Brinco",
+              "image": "/icons/earring.svg"
+            },
+            {
+              "value": "necklace",
+              "label": "Colar",
+              "image": "/icons/necklace.svg"
+            },
+            {
+              "value": "ring",
+              "label": "Anel",
+              "image": "/icons/ring.svg"
+            },
+            {
+              "value": "bracelet",
+              "label": "Pulseira",
+              "image": "/icons/bracelet.svg"
+            },
+            {
+              "value": "watch",
+              "label": "Relógio",
+              "image": "/icons/watch.svg"
+            },
+            {
+              "value": "gem",
+              "label": "Pedra / brilho",
+              "image": "/icons/gem.svg"
+            },
+            {
+              "value": "pearl",
+              "label": "Pérola",
+              "image": "/icons/pearl.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade / brilho",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "box",
+              "label": "Estojo",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "gold",
+              "label": "Banho de ouro",
+              "image": "/icons/gold.svg"
+            }
+          ],
+          "default": "gem",
+          "display": "images"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Nome",
+          "help": "Vazio, vale o nome da categoria."
+        },
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link",
+          "help": "Vale quando não há categoria."
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto",
+          "help": "No estilo com fotos. Sem foto, vale a capa da categoria ou o ícone."
+        }
+      ],
+      "default": [
+        {
+          "icon": "earring",
+          "title": "Brincos"
+        },
+        {
+          "icon": "necklace",
+          "title": "Colares"
+        },
+        {
+          "icon": "ring",
+          "title": "Anéis"
+        },
+        {
+          "icon": "bracelet",
+          "title": "Pulseiras"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "theme",
+          "label": "O do tema"
+        },
+        {
+          "value": "icons",
+          "label": "Ícones em medalhões"
+        },
+        {
+          "value": "photos",
+          "label": "Fotos em moldura"
+        },
+        {
+          "value": "list",
+          "label": "Lista com filetes"
+        }
+      ],
+      "default": "theme",
+      "help": "O do tema segue as configurações do tema, que os estilos prontos trocam."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Ao centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

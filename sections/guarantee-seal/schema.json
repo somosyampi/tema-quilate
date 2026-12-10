@@ -1,0 +1,150 @@
+{
+  "name": "Selo de garantia",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "seal_text",
+      "type": "text",
+      "label": "Texto em volta do selo",
+      "group": "Selo",
+      "default": "Garantia de qualidade · Banho reforçado · Peça certificada"
+    },
+    {
+      "id": "seal_value",
+      "type": "text",
+      "label": "Número do selo",
+      "group": "Selo",
+      "default": "1"
+    },
+    {
+      "id": "seal_unit",
+      "type": "text",
+      "label": "Texto abaixo do número",
+      "group": "Selo",
+      "default": "ano de garantia"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Compre sem medo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Garantia de 1 ano em todas as peças"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Se o banho apresentar defeito de fabricação dentro do prazo, a gente troca a sua peça. Simples assim."
+    },
+    {
+      "id": "points",
+      "type": "textarea",
+      "label": "Pontos da garantia",
+      "group": "Conteúdo",
+      "default": "Cobre defeitos de fabricação do banho\nTroca feita pelo nosso atendimento\nCertificado de garantia junto com a peça",
+      "help": "Um por linha."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": "Ver a política de garantia",
+      "help": "Aparece quando há link."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Selo à esquerda"
+        },
+        {
+          "value": "right",
+          "label": "Selo à direita"
+        },
+        {
+          "value": "center",
+          "label": "Centralizado"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

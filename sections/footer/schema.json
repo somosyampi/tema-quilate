@@ -1,0 +1,263 @@
+{
+  "name": "Rodapé",
+  "icon": "footer",
+  "pages": [],
+  "groups": [
+    "footer"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "logo",
+      "type": "boolean",
+      "label": "Logo da loja",
+      "group": "Marca",
+      "default": true,
+      "help": "Sem logo cadastrado, aparece o nome da loja. O estilo do rodapé fica nas configurações do tema."
+    },
+    {
+      "id": "description",
+      "type": "boolean",
+      "label": "Descrição da loja",
+      "group": "Marca",
+      "default": true
+    },
+    {
+      "id": "promises",
+      "type": "list",
+      "label": "Promessas no topo do rodapé",
+      "group": "Marca",
+      "max": 4,
+      "help": "{parcelas} e {pix} vêm das formas de pagamento da loja; sem o dado, o item não aparece.",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "seal",
+              "label": "Selo de garantia",
+              "image": "/icons/seal.svg"
+            },
+            {
+              "value": "hypo",
+              "label": "Antialérgico",
+              "image": "/icons/hypo.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "gold",
+              "label": "Banho de ouro",
+              "image": "/icons/gold.svg"
+            },
+            {
+              "value": "box",
+              "label": "Estojo",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "gem",
+              "label": "Pedra / brilho",
+              "image": "/icons/gem.svg"
+            },
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca e devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade / brilho",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Proteção",
+              "image": "/icons/shield.svg"
+            }
+          ],
+          "default": "check",
+          "display": "images"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "card",
+          "text": "Até {parcelas}x sem juros"
+        },
+        {
+          "icon": "pix",
+          "text": "{pix}% off no Pix"
+        },
+        {
+          "icon": "lock",
+          "text": "Compra 100% segura"
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "type": "boolean",
+      "label": "Coluna de categorias",
+      "group": "Colunas",
+      "default": true
+    },
+    {
+      "id": "categories_title",
+      "type": "text",
+      "label": "Título das categorias",
+      "group": "Colunas",
+      "default": "Peças"
+    },
+    {
+      "id": "pages_title",
+      "type": "text",
+      "label": "Título do atendimento",
+      "group": "Colunas",
+      "default": "Atendimento"
+    },
+    {
+      "id": "contact_title",
+      "type": "text",
+      "label": "Título do contato",
+      "group": "Colunas",
+      "default": "Fale com a gente"
+    },
+    {
+      "id": "whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp",
+      "group": "Contato",
+      "default": true,
+      "help": "Os contatos e as redes vêm dos dados da loja."
+    },
+    {
+      "id": "phone",
+      "type": "boolean",
+      "label": "Telefone",
+      "group": "Contato",
+      "default": false
+    },
+    {
+      "id": "email",
+      "type": "boolean",
+      "label": "E-mail",
+      "group": "Contato",
+      "default": true
+    },
+    {
+      "id": "instagram",
+      "type": "boolean",
+      "label": "Instagram",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "facebook",
+      "type": "boolean",
+      "label": "Facebook",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "tiktok",
+      "type": "boolean",
+      "label": "TikTok",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "youtube",
+      "type": "boolean",
+      "label": "YouTube",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "pinterest",
+      "type": "boolean",
+      "label": "Pinterest",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "twitter",
+      "type": "boolean",
+      "label": "X (Twitter)",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "group": "Rodapé",
+      "default": true
+    }
+  ]
+}

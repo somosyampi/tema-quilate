@@ -1,0 +1,158 @@
+{
+  "sections": [
+    {
+      "id": "offer",
+      "type": "kit-offer"
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    },
+    {
+      "id": "guarantees",
+      "type": "kit-guarantees",
+      "settings": {
+        "items": [
+          {
+            "icon": "truck",
+            "title": "Entrega para todo o Brasil",
+            "text": "Prazo e frete calculados no checkout pelo seu CEP."
+          },
+          {
+            "icon": "return",
+            "title": "Troca sem complicação",
+            "text": "7 dias para desistir da compra depois de receber."
+          },
+          {
+            "icon": "lock",
+            "title": "Compra segura",
+            "text": "Pagamento protegido do começo ao fim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "embalagem",
+      "type": "gift-wrap"
+    },
+    {
+      "id": "garantia",
+      "type": "guarantee-seal",
+      "settings": {
+        "layout": "center",
+        "scheme": "bg"
+      }
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials",
+      "settings": {
+        "layout": "spotlight",
+        "eyebrow": "Quem usa, recomenda",
+        "title": "Brilho aprovado por quem já usa"
+      }
+    },
+    {
+      "id": "reviews",
+      "type": "kit-reviews",
+      "settings": {
+        "title": "Avaliações de quem comprou"
+      }
+    },
+    {
+      "id": "tamanhos",
+      "type": "ring-size"
+    },
+    {
+      "id": "story",
+      "type": "kit-story",
+      "settings": {
+        "title": "Feita para durar, pensada para emocionar",
+        "text": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Cada peça passa por banho reforçado e acabamento à mão antes de chegar até você."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "É o tipo de detalhe que não aparece na foto, mas aparece no dia a dia: o brilho que continua lá depois de muitos usos."
+              }
+            ]
+          }
+        ],
+        "button": "Quero a minha"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "kit-faq",
+      "settings": {
+        "title": "Dúvidas frequentes",
+        "items": [
+          {
+            "question": "A peça é antialérgica?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Confira a composição na ficha da peça. Peças sem níquel são indicadas para quem tem pele sensível."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Como funciona a garantia?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "A garantia cobre defeitos de fabricação do banho no prazo informado. Fale com o atendimento e a gente resolve."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Em quanto tempo recebo?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "O prazo aparece no checkout, calculado pelo seu CEP, antes de você pagar."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Vem pronta para presente?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Sim. A peça vai em embalagem própria para presente, com cartão para a sua mensagem."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

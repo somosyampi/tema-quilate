@@ -1,0 +1,92 @@
+{
+  "name": "Quilate",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Para semijoias, joias e acessórios: um porta-joias de luxo acessível, com a foto em primeiro plano, filetes dourados e muito respiro. Cabeçalho em coluna lateral, molduras em arco, guia de aros, selo de garantia e landing pages com comparativo e embalagem para presente.",
+    "highlights": [
+      "Para semijoias, joias e acessórios, com cara de porta-joias de luxo",
+      "Cabeçalho em coluna lateral, logo entre filetes ou barra fina",
+      "Molduras com filete dourado: em arco, lapidadas ou retas",
+      "Compre por peça, por ocasião e presentes por faixa de preço",
+      "Produto com lupa, garantias perto do botão e ficha da peça",
+      "Guia de aros, selo de garantia e cuidados com a semijoia",
+      "Landing pages com comparativo, embalagem para presente e barra fixa",
+      "Três estilos prontos: Marfim, Esmeralda e Ônix"
+    ],
+    "segments": [
+      "moda"
+    ],
+    "features": [
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos",
+      "guia-de-tamanhos",
+      "comparativo",
+      "vitrine-com-abas",
+      "especificacoes-tecnicas"
+    ],
+    "changes": [
+      "Primeira versão do tema, com três estilos prontos, guia de aros, selo de garantia e landing pages com comparativo e embalagem para presente."
+    ],
+    "demo": "https://tema-quilate.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o cabeçalho em coluna lateral e o banner numa moldura em arco com filete dourado"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com o banner em arco e as garantias abaixo dos botões"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com as miniaturas à direita da foto e a compra num cartão com filete"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com a foto ampliável, o preço no Pix e as parcelas"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com atalhos de subcategoria e cards em moldura dourada"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, com o preço parcelado em cada card"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a compra em cartão e as garantias logo abaixo"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular, com a foto, o preço e o botão de compra"
+      }
+    ]
+  }
+}

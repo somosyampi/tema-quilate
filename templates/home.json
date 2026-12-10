@@ -1,0 +1,48 @@
+{
+  "sections": [
+    {
+      "id": "banner",
+      "type": "hero"
+    },
+    {
+      "id": "vantagens",
+      "type": "trust-bar"
+    },
+    {
+      "id": "pecas",
+      "type": "categories"
+    },
+    {
+      "id": "desejadas",
+      "type": "collection",
+      "settings": {
+        "eyebrow": "Mais vendidas",
+        "title": "As mais desejadas"
+      }
+    },
+    {
+      "id": "ocasioes",
+      "type": "occasions"
+    },
+    {
+      "id": "presentes",
+      "type": "price-bands"
+    },
+    {
+      "id": "garantia",
+      "type": "guarantee-seal"
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials"
+    },
+    {
+      "id": "cuidados",
+      "type": "care"
+    },
+    {
+      "id": "clube",
+      "type": "newsletter"
+    }
+  ]
+}

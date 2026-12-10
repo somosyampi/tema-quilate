@@ -1,0 +1,52 @@
+{
+  "name": "Avaliações e dúvidas",
+  "icon": "stars",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Quem comprou, conta"
+    },
+    {
+      "id": "visible",
+      "type": "number",
+      "label": "Avaliações visíveis",
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "default": 4,
+      "help": "As outras aparecem ao pedir para ver mais."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    }
+  ]
+}

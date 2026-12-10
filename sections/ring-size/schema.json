@@ -1,0 +1,229 @@
+{
+  "name": "Guia de tamanhos",
+  "icon": "document-lines",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Guia de tamanhos"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Descubra o seu aro"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Meça um anel que você já usa e compare com a tabela."
+    },
+    {
+      "id": "steps",
+      "type": "list",
+      "label": "Como medir",
+      "group": "Conteúdo",
+      "max": 4,
+      "fields": [
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Passo"
+        }
+      ],
+      "default": [
+        {
+          "text": "Escolha um anel que sirva bem no dedo em que você vai usar a peça."
+        },
+        {
+          "text": "Com uma régua, meça o diâmetro interno, de uma borda à outra."
+        },
+        {
+          "text": "Encontre a medida na tabela. Ficou entre dois aros? Escolha o maior."
+        }
+      ]
+    },
+    {
+      "id": "size_label",
+      "type": "text",
+      "label": "Título da 1ª coluna",
+      "group": "Tabela",
+      "default": "Aro"
+    },
+    {
+      "id": "diameter_label",
+      "type": "text",
+      "label": "Título da 2ª coluna",
+      "group": "Tabela",
+      "default": "Diâmetro"
+    },
+    {
+      "id": "circumference_label",
+      "type": "text",
+      "label": "Título da 3ª coluna",
+      "group": "Tabela",
+      "default": "Circunferência"
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Medidas",
+      "group": "Tabela",
+      "max": 30,
+      "help": "Confira com a tabela do seu fornecedor: cada fabricante pode variar um pouco.",
+      "fields": [
+        {
+          "id": "size",
+          "type": "text",
+          "label": "Aro"
+        },
+        {
+          "id": "diameter",
+          "type": "text",
+          "label": "Diâmetro"
+        },
+        {
+          "id": "circumference",
+          "type": "text",
+          "label": "Circunferência"
+        }
+      ],
+      "default": [
+        {
+          "size": "10",
+          "diameter": "15,9 mm",
+          "circumference": "50 mm"
+        },
+        {
+          "size": "12",
+          "diameter": "16,6 mm",
+          "circumference": "52 mm"
+        },
+        {
+          "size": "14",
+          "diameter": "17,2 mm",
+          "circumference": "54 mm"
+        },
+        {
+          "size": "16",
+          "diameter": "17,8 mm",
+          "circumference": "56 mm"
+        },
+        {
+          "size": "18",
+          "diameter": "18,5 mm",
+          "circumference": "58 mm"
+        },
+        {
+          "size": "20",
+          "diameter": "19,1 mm",
+          "circumference": "60 mm"
+        },
+        {
+          "size": "22",
+          "diameter": "19,7 mm",
+          "circumference": "62 mm"
+        },
+        {
+          "size": "24",
+          "diameter": "20,4 mm",
+          "circumference": "64 mm"
+        },
+        {
+          "size": "26",
+          "diameter": "21,0 mm",
+          "circumference": "66 mm"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Nota abaixo da tabela",
+      "group": "Tabela",
+      "default": "Na dúvida, fale com a gente antes de comprar."
+    },
+    {
+      "id": "show",
+      "type": "select",
+      "label": "Na página de produto, aparece",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Nos produtos com variação de aro ou tamanho"
+        },
+        {
+          "value": "always",
+          "label": "Em todos os produtos"
+        }
+      ],
+      "default": "auto",
+      "help": "Nas outras páginas, aparece sempre."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

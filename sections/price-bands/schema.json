@@ -1,0 +1,165 @@
+{
+  "name": "Presentes por preço",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "listing",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Presentes"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Presentes até"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Escolha pelo valor e acerte em cheio."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Faixas",
+      "group": "Conteúdo",
+      "max": 4,
+      "help": "Ligue cada faixa a uma coleção com as peças daquele valor. Sem link, a faixa leva à primeira categoria, do menor preço para o maior.",
+      "fields": [
+        {
+          "id": "value",
+          "type": "number",
+          "label": "Valor (R$)",
+          "min": 1,
+          "max": 99999,
+          "step": 1,
+          "default": 99
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto acima do valor"
+        },
+        {
+          "id": "note",
+          "type": "text",
+          "label": "Texto abaixo do valor"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "value": 99,
+          "label": "Presentes até",
+          "note": "Mimos para todo dia"
+        },
+        {
+          "value": 199,
+          "label": "Presentes até",
+          "note": "Os queridinhos"
+        },
+        {
+          "value": 299,
+          "label": "Presentes até",
+          "note": "Para datas especiais"
+        },
+        {
+          "value": 499,
+          "label": "Presentes até",
+          "note": "Para impressionar"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Aviso abaixo das faixas",
+      "group": "Conteúdo",
+      "placeholder": "Toda peça vai em embalagem para presente"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Ao centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

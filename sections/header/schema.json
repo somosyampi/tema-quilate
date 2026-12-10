@@ -1,0 +1,78 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "divider",
+      "type": "boolean",
+      "label": "Filete abaixo do cabeçalho",
+      "group": "Layout",
+      "default": true,
+      "help": "O estilo do cabeçalho (coluna lateral, logo entre filetes ou barra fina) fica nas configurações do tema, para os estilos prontos o trocarem."
+    },
+    {
+      "id": "tagline",
+      "type": "text",
+      "label": "Frase abaixo do logo",
+      "group": "Layout",
+      "help": "Aparece na coluna lateral e no cabeçalho com o logo entre filetes. Vazia, não aparece.",
+      "placeholder": "Semijoias desde 2015"
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento no menu",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "Brincos, colares, anéis…"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao abrir a busca",
+      "group": "Busca",
+      "default": true,
+      "help": "Os termos que os clientes mais buscam na loja. Numa loja nova, a lista começa vazia."
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "help": "Um termo por linha. Aparecem ao abrir a busca, antes dos mais buscados.",
+      "placeholder": "Argola dourada\nColar de pérolas"
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "default": "Mais procurados"
+    }
+  ]
+}
