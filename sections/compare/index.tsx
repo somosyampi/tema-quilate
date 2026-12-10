@@ -29,11 +29,11 @@ export default function Compare({ settings, store, model }: Props) {
             {rows.map((row, index) => (
               <tr key={index}>
                 <th scope="row">{row.label}</th>
-                <td className="compare-ours">
+                <td className="compare-ours" data-label={settings.ours || 'Nossas peças'}>
                   <Icon name="check" />
                   {row.ours}
                 </td>
-                <td className="compare-theirs">
+                <td className="compare-theirs" data-label={settings.theirs || 'Outras'}>
                   <Icon name="close" />
                   {row.theirs}
                 </td>

@@ -19,7 +19,7 @@
       "type": "text",
       "label": "Título",
       "group": "Conteúdo",
-      "default": "Presentes até"
+      "default": "Um presente para cada orçamento"
     },
     {
       "id": "text",

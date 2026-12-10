@@ -161,6 +161,24 @@
       ]
     },
     {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "line",
+          "label": "Faixa com diamantes"
+        },
+        {
+          "value": "boxed",
+          "label": "Molduras"
+        }
+      ],
+      "default": "line",
+      "display": "buttons"
+    },
+    {
       "id": "scheme",
       "type": "select",
       "label": "Cores da seção",

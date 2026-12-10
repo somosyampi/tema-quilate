@@ -138,7 +138,9 @@ produto; o texto longo (`.prose`) fica em 72ch.
 - **Tipografia:** Bodoni Moda nos títulos, didone de alto contraste, no peso 400 e com as letras levemente
   juntas; Jost no texto, geométrica e clara, em 16px com folga (165%); rótulos, menu e botões em versalete
   espaçado (`--track`). A Cinzel é a fonte dos rótulos no Ônix. Preços ficam na fonte do texto: a vírgula da
-  Bodoni some em tamanho grande.
+  Bodoni some em tamanho grande. Títulos com entrelinha de 1,3 ou mais: abaixo disso, a cedilha e os acentos
+  das maiúsculas da Bodoni encostam na linha vizinha ("PROMOÇÃO / VOCÊ É ÚNICA"). Número grande na Bodoni,
+  como nos "Presentes até", leva `font-optical-sizing: none`, que engrossa os filetes.
 - **Cores:** marfim (`--c-bg`), creme no fundo das fotos (`--c-surface`), grafite quente no texto, dourado
   envelhecido nos filetes e estrelas (`--c-gold`) e um dourado mais escuro, legível, nos sobretítulos e no acento
   (`--c-accent`). `--c-sale` granada no selo de desconto e `--c-save` verde na economia.
