@@ -174,24 +174,6 @@
       "help": "Nas outras páginas, aparece sempre."
     },
     {
-      "id": "layout",
-      "type": "select",
-      "label": "Layout",
-      "group": "Layout",
-      "options": [
-        {
-          "value": "side",
-          "label": "Tabela ao lado"
-        },
-        {
-          "value": "stacked",
-          "label": "Tabela embaixo"
-        }
-      ],
-      "default": "side",
-      "display": "buttons"
-    },
-    {
       "id": "scheme",
       "type": "select",
       "label": "Cores da seção",

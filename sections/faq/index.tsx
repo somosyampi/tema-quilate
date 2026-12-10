@@ -1,4 +1,4 @@
-import { Block, Icon, Intro, More, Rich, route, type Props, type Settings } from '../../src/shared'
+import { Block, Intro, More, Rich, route, type Props, type Settings } from '../../src/shared'
 
 export default function Faq({ id, settings, store }: Props) {
   const items = (settings.items as Settings[]).filter((item) => item.question)
@@ -14,7 +14,6 @@ export default function Faq({ id, settings, store }: Props) {
             <details key={index} name={settings.single ? `faq-${id}` : undefined} open={settings.first_open && index === 0}>
               <summary>
                 <h3>{item.question}</h3>
-                <Icon name="chevron-down" />
               </summary>
               <Rich value={item.answer} />
             </details>

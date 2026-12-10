@@ -11,7 +11,7 @@ export default function RingSize({ settings, model, preview }: Props) {
 
   return (
     <Block settings={settings} name="sizes" attrs={{ id: 'guia-de-tamanhos' }}>
-      <div className="sizes-grid wrap" data-layout={settings.layout || 'side'}>
+      <div className="sizes-grid wrap">
         <div className="sizes-guide">
           <Intro settings={settings} />
           <RingSizeArt />

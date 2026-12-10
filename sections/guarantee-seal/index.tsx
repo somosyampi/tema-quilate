@@ -23,10 +23,12 @@ export default function GuaranteeSeal({ id, settings, store }: Props) {
             <defs>
               <path id={path} d={`M120 120m-${RADIUS} 0a${RADIUS} ${RADIUS} 0 1 1 ${RADIUS * 2} 0a${RADIUS} ${RADIUS} 0 1 1-${RADIUS * 2} 0`} />
             </defs>
-            <circle className="seal-line" cx="120" cy="120" r="117" />
-            <circle className="seal-line seal-thin" cx="120" cy="120" r="111" />
-            <circle className="seal-line" cx="120" cy="120" r="73" />
-            <circle className="seal-line seal-thin" cx="120" cy="120" r="68" />
+            <g fill="none" stroke="currentColor" strokeWidth="1.1">
+              <circle cx="120" cy="120" r="117" />
+              <circle cx="120" cy="120" r="111" strokeWidth=".6" />
+              <circle cx="120" cy="120" r="73" />
+              <circle cx="120" cy="120" r="68" strokeWidth=".6" />
+            </g>
             {around && (
               <text className="seal-text" style={{ fontSize: `${size.toFixed(1)}px` } as CSSProperties}>
                 <textPath href={`#${path}`} textLength={AROUND - 4} lengthAdjust="spacing">

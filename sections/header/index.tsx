@@ -126,7 +126,7 @@ export default function Header({ settings, store, model }: Props) {
   return (
     <header
       className="site-header"
-      data-style={style}
+      data-header={style}
       data-sticky={global.header_sticky !== false || undefined}
       data-transparent={global.header_transparent || undefined}
       data-mobile-menu={global.mobile_menu}

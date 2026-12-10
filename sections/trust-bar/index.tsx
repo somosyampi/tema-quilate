@@ -10,7 +10,7 @@ export default function TrustBar({ settings, store }: Props) {
   if (!items.length) return null
 
   return (
-    <section className="trust" data-style={settings.style || 'line'} data-scheme={settings.scheme || 'bg'} style={ownColors(settings)} aria-label="Vantagens da loja">
+    <section className="trust" data-scheme={settings.scheme || 'bg'} style={ownColors(settings)} aria-label="Vantagens da loja">
       <ul className="wrap" style={{ '--n': items.length } as CSSProperties}>
         {items.map((item, index) => {
           const content = (
