@@ -1,6 +1,6 @@
 {
   "name": "Quilate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -50,7 +50,7 @@
       "vitrine-com-abas"
     ],
     "changes": [
-      "Primeira versão do tema, com três estilos prontos, guia de aros, selo de garantia e landing pages com comparativo e embalagem para presente."
+      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
     ],
     "demo": "https://tema-quilate.yampi-store.com",
     "images": [
