@@ -1,6 +1,6 @@
-import { brl } from '@yampi/store-components/lib/format'
-import { Price } from '@yampi/store-components/price'
-import { Rating } from '@yampi/store-components/rating'
+import { brl } from '@useyampi/store-components/lib/format'
+import { Price } from '@useyampi/store-components/price'
+import { Rating } from '@useyampi/store-components/rating'
 import { parcelsOf, payment, pixOf, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 

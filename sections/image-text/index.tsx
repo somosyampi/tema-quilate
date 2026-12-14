@@ -1,4 +1,4 @@
-import type { Banner } from '@yampi/store-components/lib/home'
+import type { Banner } from '@useyampi/store-components/lib/home'
 import { GemArt } from '../../src/art'
 import { Actions, Art, Block, Frame, isFirst, Ornament, Rich, type Props } from '../../src/shared'
 

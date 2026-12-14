@@ -1,5 +1,5 @@
-import { Crumbs } from '@yampi/store-components/crumbs'
-import { Prose } from '@yampi/store-components/prose'
+import { Crumbs } from '@useyampi/store-components/crumbs'
+import { Prose } from '@useyampi/store-components/prose'
 import { Ornament, type Props } from '../../src/shared'
 
 export default function PageContent({ model }: Props) {
