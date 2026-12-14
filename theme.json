@@ -1,6 +1,6 @@
 {
   "name": "Quilate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "model": 2,
   "hosts": {
     "frame": [
@@ -50,7 +50,7 @@
       "vitrine-com-abas"
     ],
     "changes": [
-      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
+      "Produtos e coleções com o endereço \"categoria\", \"colecao\" ou \"promocao\" voltam a ter o link certo"
     ],
     "demo": "https://tema-quilate.yampi-store.com",
     "images": [
