@@ -1,6 +1,6 @@
-import { Combos } from '@yampi/store-components/combos'
-import { KitOffer } from '@yampi/store-components/kit'
-import { buyable } from '@yampi/store-components/lib/offers'
+import { Combos } from '@useyampi/store-components/combos'
+import { KitOffer } from '@useyampi/store-components/kit'
+import { buyable } from '@useyampi/store-components/lib/offers'
 import { Block, Hint, Intro, type Props } from '../../src/shared'
 
 const KIT_LABELS = { eyebrow: 'Conjunto', total: 'O conjunto sai por', add: 'Adicionar o conjunto à sacola' }
